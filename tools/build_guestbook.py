@@ -68,6 +68,8 @@ def main():
 </head>
 <body bgcolor="#008080" text="#000000" link="#0000FF" vlink="#800080">
 
+<marquee bgcolor="#000000" scrollamount="4"><font face="Courier New" color="#FFFF00" size="3"><b>*** Thanks for signing my guestbook!!! *** Come back soon *** </b></font></marquee>
+
 <center>
 <table width="600" border="2" cellpadding="8" cellspacing="0" bgcolor="#C0C0C0">
 <tr><td bgcolor="#000080" align="center">

@@ -1,0 +1,24 @@
+name: Sign the guestbook
+description: Leave a message on the Red-Eared Slider guestbook page.
+title: "Guestbook entry"
+labels: ["guestbook"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for stopping by! Your entry shows up on the guestbook page about a minute after you submit it."
+  - type: input
+    attributes:
+      label: Your name
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Where are you from?
+  - type: input
+    attributes:
+      label: How did you find this site?
+  - type: textarea
+    attributes:
+      label: Message
+    validations:
+      required: true
